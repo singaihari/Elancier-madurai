@@ -1,0 +1,87 @@
+<html>
+	<head>
+		<title></title>
+	<link rel="stylesheet" href="css/bootstrap.css">
+	<link rel="stylesheet" href="css/style.css">
+	<script src="js/bootstrap.js"></script>
+	
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+      
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+	</head>
+
+	<body>
+		<div class="wrapper">
+			<header class="text-center mt-5">
+				<h2 class="fw-bolder">Tasks</h2>
+			</header>
+
+			<div class="content1">
+				<div class=" text-center mt-5 pt-3 pb-4">
+					<i class="bi bi-file-earmark-text text-danger display-2 fw-bolder"></i>
+				</div>
+				<div class=" text-center">
+					<h3>No EOD Reports</h3>
+					<p class="text-secondary">Pull Down to refresh or add a new report.</p>
+				</div>
+			</div>
+
+			
+				
+              <div class="text-end">
+              	<!-- Button trigger modal -->
+<button type="button" class="btn btn-danger  shadow-sm p-3 bg-tertiary rounded" data-bs-toggle="modal" data-bs-target="#exampleModal">
+  <i class="bi bi-plus-lg text-white bg-danger mb-3"></i>
+</button>
+
+<!-- Modal -->
+<div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-fullscreen">
+    <div class="modal-content">
+      <div class="header">
+       
+        <button type="button" class="btn-close p-3 m-3" data-bs-dismiss="modal" aria-label="Close"><span><p class="fw-bolder"></p></span></button>
+
+      </div>
+      <div class="modal-body">
+        <div class="text-start">
+     <h3 class="fw-bolder ms-3">Submit EOD</h3>
+
+     <textarea class="form-control fw-bolder text-secondary border-danger bg-light-subtle" rows="17" placeholder="Write your End Of Day Report here..."></textarea>
+
+     <button class="btn btn-danger w-100 text-white rounded mt-4" type="button">Submit</button>
+
+        </div>
+      </div>
+      
+    </div>
+  </div>
+</div>
+              </div>
+
+
+            
+
+
+
+           <footer class="sticky-bottom shadow-lg bg-white pt-3">
+			<div class="row g-0">
+				<div class="col-4 text-center">
+					<a href="#"><i class="bi bi-house-door-fill text-secondary"></i></a>
+					<p class="text-secondary">Home</p>
+				</div>
+				<div class="col-4 text-center">
+					<a href="#"><i class="bi bi-check-circle fw-bolder text-danger"></i></a>
+					<p class="text-danger">Tasks</p>
+				</div>
+				<div class="col-4 text-center">
+					<a href="#"><i class="bi bi-person text-secondary"></i></a>
+					<p class="text-secondary">Profile</p>
+				</div>
+			</div>
+		</footer>
+
+
+		</div>
+	</body>
+</html>

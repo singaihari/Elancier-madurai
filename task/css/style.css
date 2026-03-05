@@ -1,0 +1,60 @@
+.content {
+    padding: 0px 440px;
+}
+
+ .text-center.rounded-4.shadow.p-3.mb-5.bg-tertiary.rounded {
+   margin: 0px 570px; 
+}
+
+.text-center.shadow.p-3.mb-5.bg-tertiary.rounded {
+     margin: 0px 124px;
+}
+
+button.btn.flow-control.float-start {
+    width: 100%;
+    padding-right: 85%;
+    border-bottom: solid 1px;
+}
+
+.btn span {
+    margin-left: 81%;
+}
+
+.loo span {
+    margin-left: 84%;
+}
+.logo span {
+    margin-left: 85%;
+}
+
+.lgo span {
+    margin-left: 84%;
+}
+
+.ogo span {
+    margin-left: 86%;
+}
+
+.log span {
+    margin-left: 84%;
+}
+
+.text-end {
+    padding-top: 200px;
+    margin-right: 20px;
+    margin-bottom: 17px;
+}
+
+.ddn {
+    padding-bottom: 200px;
+}
+
+
+
+.ddn button.btn {
+    margin-left: 195px;
+}
+
+.ddn p {
+    margin-left: 210px;
+}
